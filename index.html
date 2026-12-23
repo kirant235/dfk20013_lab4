@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - DFK20013 MK04</title>
+    <!-- Bootstrap 5 CSS CDN -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- 1. Responsive Navbar with Collapse Menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">TechSolutions</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container (From your Part 2 Reference Code) -->
+    <div class="container my-5">
+
+        <!-- 2. Hero Jumbotron Section -->
+        <div class="p-5 mb-5 bg-primary text-white rounded-3 shadow-sm text-center">
+            <h1 class="display-5 fw-bold">Welcome to TechSolutions</h1>
+            <p class="lead">Modern web design, responsive interfaces, and digital solutions for your business.</p>
+            <a href="#services" class="btn btn-light btn-lg mt-2 fw-semibold">Explore Services</a>
+        </div>
+
+        <!-- 3. Layout of 3 Service Cards (12-Column Grid System) -->
+        <section id="services">
+            <h2 class="text-center fw-bold mb-4">Our Services</h2>
+            <div class="row g-4">
+
+                <!-- Column 1: 4 columns on desktop, 12 on phone -->
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Service 1</span>
+                            <h5 class="card-title fw-bold">Web Design &amp; UI</h5>
+                            <p class="card-text text-muted">
+                                Building semantic document structures and styling them with modern responsive layouts.
+                            </p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: 4 columns on desktop, 12 on phone -->
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Service 2</span>
+                            <h5 class="card-title fw-bold">Responsive Development</h5>
+                            <p class="card-text text-muted">
+                                Mastering the 12-column grid system, responsive breakpoints, and pre-built UI components.
+                            </p>
+                            <a href="#" class="btn btn-outline-success btn-sm">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 3: 4 columns on desktop, 12 on phone -->
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">Service 3</span>
+                            <h5 class="card-title fw-bold">Interactive Web Apps</h5>
+                            <p class="card-text text-muted">
+                                Adding dynamic functionality and interactive DOM features for seamless user experiences.
+                            </p>
+                            <a href="#" class="btn btn-outline-warning text-dark btn-sm">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle (Required for Navbar Collapse Menu) -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
